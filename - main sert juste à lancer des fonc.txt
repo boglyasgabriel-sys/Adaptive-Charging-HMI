@@ -1,0 +1,24 @@
+- main sert juste à lancer des fonctions et définir des parametres
+- les poids on s'en soucie pas 
+- temps = en heure  
+- ne pas modif Cs, Cm et Tmax
+- garder la structure de données 
+
+- à modifier : compute plan, ce qui suppose de décaler toutes les valeurs de temps. 
+- garder une variable qui prend en mémoire le 0 initiale
+- voir la doc sur les sequences Svc et Svh 
+- dans les temps , on ne code que la durée du slot 
+
+
+- un bouton d'acceleration
+- à la fin de chaque slot, possibilité d'ajouter un evenement 
+- une touche pause 
+- à tout moment pouvoir dire qu'un véhicule part, mais les bornes ou ya déjà un véhicule restent affectés
+
+- c'est l'affichage Schedule by station qui nous interresse dans un premier temps, il n'est pas static, il y a une barre de temps qui progresse 
+- l'affichage véhicule par vécicule sera fait dans un second temps 
+
+
+
+
+- but : tester la robustesse de l'algo 
