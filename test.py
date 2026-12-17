@@ -1,5 +1,5 @@
 import tkinter as tk
-from tkinter import ttk
+from tkinter import RAISED, ttk
 import scheduling_projet_3A as sp3a
 
 
@@ -22,6 +22,8 @@ class App(tk.Tk):
 
         ttk.Button(btn_frame, text="Incrémenter", command=self.incrementer).pack(side="left", padx=5)
         ttk.Button(btn_frame, text="Réinitialiser", command=self.reinitialiser).pack(side="left", padx=5)
+        ttk.Button(btn_frame, text ="spider", cursor="spider").pack(side="left", padx=5)
+        ttk.Button(btn_frame, text ="shuttle", cursor="shuttle").pack(side="left", padx=5)
 
         self.log = tk.Text(main_frame, height=6, state="disabled")
         self.log.pack(fill="both", expand=True)
