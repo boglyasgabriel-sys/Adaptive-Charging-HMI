@@ -14,8 +14,7 @@ class App(tk.Tk):
         main_frame = ttk.Frame(self, padding=15)
         main_frame.pack(fill="both", expand=True)
 
-        self.label = ttk.Label(main_frame, text="Compteur : 0", font=("Segoe UI", 12))
-        self.label.pack(pady=(0, 10))
+        self.Canvas(main_frame, width=250, height=100, bg='ivory').pack(side=TOP, padx=5, pady=5)
 
         btn_frame = ttk.Frame(main_frame)
         btn_frame.pack(pady=(0, 10))
